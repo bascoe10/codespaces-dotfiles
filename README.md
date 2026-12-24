@@ -5,7 +5,9 @@ Bootstrap scripts for a Codespaces environment.
 ## What this repo does
 
 - Installs Claude Code CLI via npm (`@anthropic-ai/claude-code`).
+- Installs Codex CLI via npm (`@openai/codex`).
 - Installs AWS CLI v2.
+- Installs the [ponytail](https://github.com/DietrichGebert/ponytail) skills for Claude Code and Codex.
 
 ## Quick start
 
@@ -20,6 +22,11 @@ sh install.sh
 - `curl`
 - `npm` (Node.js)
 - `sudo` (for `apt-get` and AWS CLI install)
+
+## After install
+
+- Sign in: run `claude`, and `codex login --device-auth`.
+- In Codex, run `/hooks` once and trust ponytail's two hooks.
 
 ## Codespaces setup
 

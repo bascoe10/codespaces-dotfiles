@@ -17,6 +17,10 @@ echo "Installing Claude Code CLI..."
 npm install -g @anthropic-ai/claude-code
 echo "Claude Code CLI installation complete."
 
+echo "Installing Codex CLI..."
+npm install -g @openai/codex
+echo "Codex CLI installation complete."
+
 echo "Pulling CLAUDE.md from gist..."
 mkdir -p "$HOME/.claude"
 curl -fsSL "https://gist.githubusercontent.com/bascoe10/1469e3e476c40a17296d0c68b5337b6e/raw/CLAUDE.md" -o "$HOME/.claude/CLAUDE.md"
@@ -32,3 +36,10 @@ else
 	rm -rf /tmp/awscliv2.zip /tmp/aws
 	echo "AWS CLI installation complete."
 fi
+
+echo "Installing ponytail skills for Claude Code and Codex..."
+claude plugin marketplace add DietrichGebert/ponytail
+claude plugin install ponytail@ponytail
+codex plugin marketplace add DietrichGebert/ponytail
+codex plugin add ponytail@ponytail
+echo "ponytail installed. In Codex, run /hooks once to trust its hooks."
