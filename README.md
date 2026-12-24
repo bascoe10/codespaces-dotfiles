@@ -8,6 +8,9 @@ Bootstrap scripts for a Codespaces environment.
 - Installs Codex CLI via npm (`@openai/codex`).
 - Installs AWS CLI v2.
 - Installs the [ponytail](https://github.com/DietrichGebert/ponytail) skills for Claude Code and Codex.
+- Installs Claude Code plugins: `security-guidance`, `context7`, and language servers for Python, Ruby and Kotlin.
+  - Ruby is skipped if the Codespace has no Ruby.
+  - Kotlin downloads about 360 MB and uses 1.2 GB of disk. Bump `KOTLIN_LSP_VERSION` in `install.sh` to update it.
 
 ## Quick start
 
